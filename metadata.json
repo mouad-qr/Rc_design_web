@@ -1,0 +1,8 @@
+{
+  "name": "Rc Design — Imprimerie Commerciale",
+  "description": "Imprimerie commerciale à Bouzareah, Alger. Conception graphique, impression offset et numérique haute qualité, packaging et PLV. Ouvert 24h/24.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
